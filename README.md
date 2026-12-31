@@ -83,6 +83,12 @@ The following environment variables can be used to configure the image generatio
 cargo test
 ```
 
+### Running Benchmarks
+
+```bash
+cargo bench --bench render
+```
+
 ### Example
 
 The crate includes an example that demonstrates how to generate an image:
